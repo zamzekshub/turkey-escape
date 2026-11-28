@@ -13,7 +13,7 @@ export const SCREEN_OVER = 'over';
 export const SCREEN_WIN = 'win';
 
 /** The panel's width; its height grows with its lines: room for the title, the lines and the prompt. */
-const PANEL = { width: 640, top: 150, line: 34, bottom: 76 };
+const PANEL = { width: 800, top: 150, line: 34, bottom: 76 };
 
 function cachedLabel(prefix) {
   let value = -1;

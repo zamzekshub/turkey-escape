@@ -113,5 +113,5 @@ export function stageShot(name, world) {
     }
   }
   const over = world.state.lives === 0;
-  return { screen: won ? SCREEN_WIN : over ? SCREEN_OVER : SCREEN_PLAY, best: world.state.score };
+  return { screen: won ? SCREEN_WIN : over ? SCREEN_OVER : SCREEN_PLAY, best: Math.floor(world.state.score) };
 }
